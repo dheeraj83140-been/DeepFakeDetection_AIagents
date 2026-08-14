@@ -188,4 +188,3 @@ Please ensure compliance with applicable privacy and ethical guidelines.
 **Shruti Kandagatla**  
 📧 *shrple@yahoo.com*  
 🌐 [GitHub: ShrutiKandagatla](https://github.com/ShrutiKandagatla)
-"# DeepFakeDetection_AIagents" 
