@@ -185,6 +185,6 @@ Please ensure compliance with applicable privacy and ethical guidelines.
 
 ## 👩‍💻 **Maintainer**
 
-**Shruti Kandagatla**  
-📧 *shrple@yahoo.com*  
-🌐 [GitHub: ShrutiKandagatla](https://github.com/ShrutiKandagatla)
+**Chintalapudi Dheeraj**  
+dheerajchintalapudi30@gmail.com
+🌐 [GitHub:dheeraj83140-been(https://github.com/dheeraj83140-been)
